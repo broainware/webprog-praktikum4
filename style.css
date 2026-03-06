@@ -1,0 +1,124 @@
+:root {
+    /* Palet warna tema gelap ungu */
+    --primary-bg: #0f172a; /* Hitam kebiruan pekat */
+    --secondary-bg: #1e1b4b; /* Ungu tua */
+    --accent-purple: #a855f7; /* Ungu cerah */
+    --accent-glow: #7c3aed;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    /* Gradasi Background */
+    background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
+    background-attachment: fixed;
+    color: var(--text-main);
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.app-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    background: rgba(30, 41, 59, 0.7); /* Efek Glassmorphism */
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+    padding-bottom: 20px;
+}
+
+h1 { margin: 0; font-size: 28px; letter-spacing: -1px; }
+h1 span { 
+    background: linear-gradient(to right, #a855f7, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+p { margin-top: 5px; color: var(--text-muted); font-size: 14px; }
+
+/* Styling Form & Search */
+.form-section { 
+    background: rgba(124, 58, 237, 0.05);
+    margin-bottom: 30px; 
+    padding: 25px; 
+    border: 1px dashed var(--accent-purple); 
+    border-radius: 12px; 
+}
+
+#formMahasiswa { display: flex; gap: 12px; flex-wrap: wrap; }
+#formMahasiswa input, .search-bar input { 
+    padding: 12px 16px; 
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(168, 85, 247, 0.3); 
+    border-radius: 8px; 
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+#formMahasiswa input:focus, .search-bar input:focus {
+    border-color: var(--accent-purple);
+    box-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
+}
+
+/* Button Styling */
+button {
+    background: linear-gradient(45deg, var(--accent-glow), #ec4899);
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(124, 58, 237, 0.4);
+}
+
+/* Tabel Styling */
+table { width: 100%; border-collapse: collapse; }
+
+th {
+    text-align: left;
+    padding: 16px;
+    background-color: rgba(168, 85, 247, 0.1);
+    font-size: 12px;
+    color: var(--accent-purple);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+td { padding: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+
+/* Badge & Action Buttons */
+.kamar-tag {
+    background: rgba(168, 85, 247, 0.2);
+    color: #e9d5ff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--accent-purple);
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.btn-edit { background: #d97706; } /* Oranye gelap untuk edit */
+.btn-hapus { background: #be123c; } /* Merah gelap untuk hapus */
+
+.info-text { text-align: center; padding: 40px; color: var(--text-muted); }
